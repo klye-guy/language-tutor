@@ -471,6 +471,55 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | お持ち帰り / おもちかえり | omochikaeri | takeout (sign) | 2026-11-21 |
 | 大盛り / おおもり | ōmori | large portion (sign) | 2026-11-21 |
 | 〆 / しめ | shime | dish to finish the night with (sign) | 2026-11-21 |
+| 冬 / ふゆ | fuyu | winter | 2026-11-22 |
+| 夏 / なつ | natsu | summer | 2026-11-22 |
+| カレンダー | karendā | calendar | 2026-11-22 |
+| 雪 / ゆき | yuki | snow | 2026-11-22 |
+| 雪が降ります / ゆきがふります | yuki ga furimasu | it snows | 2026-11-22 |
+| 雪だるま / ゆきだるま | yukidaruma | snowman | 2026-11-22 |
+| かき氷 / かきごおり | kakigōri | shaved ice | 2026-11-22 |
+| 鍋 / なべ | nabe | hot pot | 2026-11-22 |
+| おでん | oden | simmered winter stew | 2026-11-22 |
+| 熱い / あつい | atsui | hot (food, things you touch) | 2026-11-22 |
+| あったまります (温まります) | attamarimasu | warm up | 2026-11-22 |
+| 果物 / くだもの | kudamono | fruit | 2026-11-22 |
+| みかん | mikan | mandarin orange | 2026-11-22 |
+| スキー / スノーボード / スケート | sukii / sunōbōdo / sukēto | skiing / snowboarding / skating | 2026-11-22 |
+| スポーツ | supōtsu | sports | 2026-11-22 |
+| クリスマス / バレンタイン | kurisumasu / barentain | Christmas / Valentine's Day | 2026-11-22 |
+| お正月 / おしょうがつ | oshōgatsu | New Year | 2026-11-22 |
+| 行事 / ぎょうじ | gyōji | annual event | 2026-11-22 |
+| だんだん | dandan | gradually | 2026-11-22 |
+| 綺麗 / きれい | kirei | pretty, beautiful; clean | 2026-11-22 |
+| 水色 / みずいろ | mizuiro | light blue | 2026-11-22 |
+| 緑 / みどり | midori | green | 2026-11-22 |
+| 春夏秋冬 / しゅんかしゅうとう | shunkashūtō | the four seasons | 2026-11-22 |
+| 水 / みず | mizu | water | 2026-11-22 |
+| 砂 / すな | suna | sand | 2026-11-22 |
+| 草 / くさ | kusa | grass | 2026-11-22 |
+| 岩 / いわ | iwa | rock | 2026-11-22 |
+| 生き物 / いきもの | ikimono | living thing, creature | 2026-11-22 |
+| 熊 / くま | kuma | bear | 2026-11-22 |
+| 魚 / さかな | sakana | fish | 2026-11-22 |
+| 蟹 / かに | kani | crab | 2026-11-22 |
+| タコ | tako | octopus | 2026-11-22 |
+| 怖い / こわい | kowai | scary | 2026-11-22 |
+| 危ない / あぶない (危険 / きけん) | abunai (kiken) | dangerous | 2026-11-22 |
+| 釣り / つり | tsuri | fishing | 2026-11-22 |
+| 泳ぎます / およぎます | oyogimasu | swim | 2026-11-22 |
+| ハイキング / キャンプ | haikingu / kyanpu | hiking / camping | 2026-11-22 |
+| 登山口 / とざんぐち | tozanguchi | trailhead (sign) | 2026-11-22 |
+| 山頂 / さんちょう | sanchō | summit (sign) | 2026-11-22 |
+| 約〜 / やく | yaku | about, approximately (sign: 約30分) | 2026-11-22 |
+| 注意 / ちゅうい | chūi | caution (sign) | 2026-11-22 |
+| 熊出没注意 / くましゅつぼつちゅうい | kuma shutsubotsu chūi | watch out for bears (sign) | 2026-11-22 |
+| 〜禁止 / きんし | kinshi | ~ prohibited (sign) | 2026-11-22 |
+| 遊泳禁止 / ゆうえいきんし | yūei kinshi | no swimming (sign) | 2026-11-22 |
+| 立入禁止 / たちいりきんし | tachiiri kinshi | keep out (sign) | 2026-11-22 |
+| 冬季閉鎖 / とうきへいさ | tōki heisa | closed in winter (sign) | 2026-11-22 |
+| 積雪 / 凍結 | sekisetsu / tōketsu | snow cover / icy (sign) | 2026-11-22 |
+| 駐車場 / ちゅうしゃじょう | chūshajō | parking lot (sign) | 2026-11-22 |
+| 展望台 / てんぼうだい | tenbōdai | observation deck | 2026-11-22 |
 
 ## Grammar points
 
@@ -594,3 +643,11 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 〜の香りがします | it smells of ~ (海老のいい香りがしました) | 2026-11-21 |
 | [thing]を[n]本ください | ~ skewers/bottles of ~, please (つくねを２本ください) | 2026-11-21 |
 | 〜と思います | I think ~ (安いと思います / 役に立つと思います) | 2026-11-21 |
+| 〜といえば何ですか / 〜といえば〜です | what comes to mind when you say ~? / when you say ~, it's ~ (冬の食べ物といえば鍋です) | 2026-11-22 |
+| 〜について話します | talk about ~ (今日は冬について話します) | 2026-11-22 |
+| AですかBですか / それとも | A or B? (offering a choice: 好きですか？それとも嫌いですか？) | 2026-11-22 |
+| だんだん〜くなってきました | has gradually become ~ (だんだん寒くなってきました) | 2026-11-22 |
+| [place]に[living thing]がいます / いません | there is / isn't (animate: 海に熊はいません) vs. あります for objects | 2026-11-22 |
+| 〜て、〜します (山に行って、ハイキングをします) | go somewhere and do ~ (te-form sequence) | 2026-11-22 |
+| 〜ないでください | please don't ~ (sign: 一人で歩かないでください, recognize only) | 2026-11-22 |
+| 〜のため | because of ~ (formal, signs: 積雪・凍結のため, recognize only) | 2026-11-22 |
