@@ -520,6 +520,55 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 積雪 / 凍結 | sekisetsu / tōketsu | snow cover / icy (sign) | 2026-11-22 |
 | 駐車場 / ちゅうしゃじょう | chūshajō | parking lot (sign) | 2026-11-22 |
 | 展望台 / てんぼうだい | tenbōdai | observation deck | 2026-11-22 |
+| 朝 / 昼 / 夕方 / 夜 | asa / hiru / yūgata / yoru | morning / midday / evening / night (昼, 夕方 new) | 2026-11-23 |
+| 布団 / ふとん | futon | futon bedding | 2026-11-23 |
+| 起こします / おこします | okoshimasu | wake (someone) up (vs. 起きます, get up) | 2026-11-23 |
+| まず / それから / そして | mazu / sorekara / soshite | first / after that / and then | 2026-11-23 |
+| 手と顔を洗います | te to kao o araimasu | wash hands and face | 2026-11-23 |
+| 洗濯機 / 洗濯物 | sentakuki / sentakumono | washing machine / laundry | 2026-11-23 |
+| たたみます | tatamimasu | fold (laundry) | 2026-11-23 |
+| 化粧をします / けしょう | keshō o shimasu | put on makeup | 2026-11-23 |
+| おむつを替えます | omutsu o kaemasu | change a diaper | 2026-11-23 |
+| ごちそうさま | gochisōsama | said after eating | 2026-11-23 |
+| お皿 / コップ | osara / koppu | plate / cup | 2026-11-23 |
+| 着替えます / きがえます | kigaemasu | change clothes | 2026-11-23 |
+| 寝癖を直します / ねぐせ | neguse o naoshimasu | fix bedhead | 2026-11-23 |
+| 準備 / じゅんび | junbi | preparation, getting ready | 2026-11-23 |
+| 連れていきます / つれていきます | tsurete ikimasu | take (a person) somewhere | 2026-11-23 |
+| 忙しい / いそがしい | isogashii | busy | 2026-11-23 |
+| やることがたくさんあります | yaru koto ga takusan arimasu | there's a lot to do | 2026-11-23 |
+| 家事 / かじ | kaji | housework, chores | 2026-11-23 |
+| 料理 / 掃除 / 洗濯 | ryōri / sōji / sentaku | cooking / cleaning / laundry | 2026-11-23 |
+| 例えば / たとえば | tatoeba | for example | 2026-11-23 |
+| 嫌です / いやです | iya desu | I hate it, no thanks | 2026-11-23 |
+| 一緒に / いっしょに | issho ni | together | 2026-11-23 |
+| 協力して / きょうりょくして | kyōryoku shite | cooperating | 2026-11-23 |
+| お皿洗い / おさらあらい | osara-arai | washing the dishes | 2026-11-23 |
+| ゴシゴシ | goshigoshi | scrub scrub (sound word) | 2026-11-23 |
+| 交代で / こうたいで | kōtai de | taking turns | 2026-11-23 |
+| 次の日 / つぎのひ | tsugi no hi | the next day | 2026-11-23 |
+| 週に〜回 / しゅうに〜かい | shū ni ~kai | ~ times a week | 2026-11-23 |
+| 地図 / 日本地図 | chizu / Nihon chizu | map / map of Japan | 2026-11-23 |
+| 都道府県 / とどうふけん | todōfuken | Japan's 47 prefectures | 2026-11-23 |
+| 〜県 / 〜けん | ~ken | ~ prefecture | 2026-11-23 |
+| 北海道 / ほっかいどう | Hokkaidō | Hokkaido | 2026-11-23 |
+| 生まれました / うまれました | umaremashita | was born | 2026-11-23 |
+| 赤ちゃん / あかちゃん | akachan | baby | 2026-11-23 |
+| 引っ越しました / ひっこしました | hikkoshimashita | moved (house) | 2026-11-23 |
+| 戻りました / もどりました | modorimashita | went back | 2026-11-23 |
+| 小学校 / 中学校 / 高校 / 大学 | shōgakkō / chūgakkō / kōkō / daigaku | elementary / junior high / high school / university | 2026-11-23 |
+| 卒業します / そつぎょう | sotsugyō shimasu | graduate | 2026-11-23 |
+| 二十歳 / はたち | hatachi | 20 years old (special reading) | 2026-11-23 |
+| 留学しました / りゅうがく | ryūgaku shimashita | studied abroad | 2026-11-23 |
+| 結婚しました / けっこん | kekkon shimashita | got married | 2026-11-23 |
+| 今までずっと | ima made zutto | all the way up to now | 2026-11-23 |
+| コインランドリー | koin randorii | coin laundry (sign) | 2026-11-23 |
+| 年中無休 / ねんじゅうむきゅう | nenjū mukyū | open every day of the year (sign) | 2026-11-23 |
+| 洗剤 / 自動投入 | senzai / jidō tōnyū | detergent / added automatically (sign) | 2026-11-23 |
+| 乾燥機 / 洗濯乾燥機 | kansōki / sentaku kansōki | dryer / washer-dryer (sign) | 2026-11-23 |
+| 両替機 / 千円札のみ | ryōgaeki / sen'en-satsu nomi | change machine / 1,000-yen bills only (sign) | 2026-11-23 |
+| 燃えるゴミ / 燃えないゴミ | moeru gomi / moenai gomi | burnable / non-burnable trash (bin labels) | 2026-11-23 |
+| ペットボトル / 缶・びん | petto botoru / kan・bin | plastic bottles / cans and glass bottles (bin labels) | 2026-11-23 |
 
 ## Grammar points
 
@@ -651,3 +700,22 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 〜て、〜します (山に行って、ハイキングをします) | go somewhere and do ~ (te-form sequence) | 2026-11-22 |
 | 〜ないでください | please don't ~ (sign: 一人で歩かないでください, recognize only) | 2026-11-22 |
 | 〜のため | because of ~ (formal, signs: 積雪・凍結のため, recognize only) | 2026-11-22 |
+| 〜たら、まず〜。それから〜。そして〜。 | tell a routine in order (起きたら、まずトイレに行きます) | 2026-11-23 |
+| [time]になったら〜ます | when it gets to [time], I ~ (７時半になったら家族を起こします) | 2026-11-23 |
+| 〜終わったら / 〜終わりました | when finished ~ing / finished ~ing (食べ終わったら) | 2026-11-23 |
+| [person]を[place]に連れていきます | take someone somewhere | 2026-11-23 |
+| AからBに着替えます | change from A into B | 2026-11-23 |
+| 〜を手伝います | help with ~ (子供たちの準備を手伝います) | 2026-11-23 |
+| あまり〜じゃありません / 全く〜ません | not really ~ / not ~ at all | 2026-11-23 |
+| 〜なければいけません (しなければいけません) | have to ~ | 2026-11-23 |
+| [chore]は[person]がします / 交代でします | topic は + doer が: who does what | 2026-11-23 |
+| 食べた後 | after ~ing (〜た後) | 2026-11-23 |
+| 週に[n]回 | [n] times a week | 2026-11-23 |
+| 〜で生まれました | was born in ~ | 2026-11-23 |
+| [age]から[age]まで[n]年間、〜に住んでいました | lived in ~ from age to age, for n years (past continuous) | 2026-11-23 |
+| [age]の時に〜 | when I was [age], ~ | 2026-11-23 |
+| 〜に引っ越しました / 〜に戻りました | moved to ~ / went back to ~ | 2026-11-23 |
+| 〜を卒業するまで | until graduating from ~ | 2026-11-23 |
+| 今までずっと〜ています | have been ~ing all along until now | 2026-11-23 |
+| Nのうち | out of N (４７都道府県のうち４つ) | 2026-11-23 |
+| 住んでいます / 住んでいました / 住んだことがあります | live (now) / lived (then) / have lived (at some point) | 2026-11-23 |
