@@ -569,6 +569,55 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 両替機 / 千円札のみ | ryōgaeki / sen'en-satsu nomi | change machine / 1,000-yen bills only (sign) | 2026-11-23 |
 | 燃えるゴミ / 燃えないゴミ | moeru gomi / moenai gomi | burnable / non-burnable trash (bin labels) | 2026-11-23 |
 | ペットボトル / 缶・びん | petto botoru / kan・bin | plastic bottles / cans and glass bottles (bin labels) | 2026-11-23 |
+| この前 / このまえ | kono mae | the other day | 2026-11-26 |
+| モーニング / ランチ / ディナー | mōningu / ranchi / dinā | breakfast / lunch / dinner (eating out) | 2026-11-26 |
+| 何料理 / なにりょうり | nani ryōri | what kind of food (cuisine)? | 2026-11-26 |
+| イタリア料理 / タイ料理 / 中華料理 / メキシコ料理 | itaria / tai / chūka / mekishiko ryōri | Italian / Thai / Chinese / Mexican food | 2026-11-26 |
+| 店内 / てんない | tennai | inside the shop | 2026-11-26 |
+| 店員さん / てんいんさん | ten'in-san | shop staff | 2026-11-26 |
+| カラフル / 派手 / はで | karafuru / hade | colorful / flashy | 2026-11-26 |
+| 天井 / 壁 / てんじょう / かべ | tenjō / kabe | ceiling / wall | 2026-11-26 |
+| 国旗 / こっき | kokki | national flag | 2026-11-26 |
+| お酒が弱い / おさけがよわい | osake ga yowai | can't hold one's alcohol | 2026-11-26 |
+| 形 / かたち | katachi | shape | 2026-11-26 |
+| 帽子 / お面 / ぼうし / おめん | bōshi / omen | hat / mask | 2026-11-26 |
+| 死者の日 / ししゃのひ | shisha no hi | Day of the Dead | 2026-11-26 |
+| 〜種類 / しゅるい | ~ shurui | ~ kinds | 2026-11-26 |
+| 牛肉 / 豚肉 / 鶏肉 | gyūniku / butaniku / toriniku | beef / pork / chicken | 2026-11-26 |
+| 玉ねぎ / パクチー | tamanegi / pakuchī | onion / cilantro | 2026-11-26 |
+| 挟みます / はさみます | hasamimasu | sandwich, wrap (between) | 2026-11-26 |
+| 〜につけて食べます | ~ ni tsukete tabemasu | eat dipped in ~ | 2026-11-26 |
+| どれも全部 / どれもぜんぶ | doremo zenbu | every single one | 2026-11-26 |
+| 食事 / しょくじ | shokuji | meal | 2026-11-26 |
+| 挨拶 / あいさつ | aisatsu | greeting, set phrase | 2026-11-26 |
+| ごちそうさまでした | gochisōsama deshita | thanks for the meal (full, polite) | 2026-11-26 |
+| 右手 / 左手 / 両手 | migite / hidarite / ryōte | right hand / left hand / both hands | 2026-11-26 |
+| 両手を合わせます | ryōte o awasemasu | put your palms together | 2026-11-26 |
+| 頭を下げます / あたまをさげます | atama o sagemasu | bow your head | 2026-11-26 |
+| 器 / 茶碗 / うつわ / ちゃわん | utsuwa / chawan | bowl, dish / rice bowl | 2026-11-26 |
+| 肘 / ひじ | hiji | elbow | 2026-11-26 |
+| 行儀が悪い / ぎょうぎがわるい | gyōgi ga warui | bad manners | 2026-11-26 |
+| 叱られます / しかられます | shikararemasu | get scolded | 2026-11-26 |
+| 開けます / 閉じます | akemasu / tojimasu | open / close | 2026-11-26 |
+| くちゃくちゃ / もぐもぐ | kucha-kucha / mogu-mogu | noisy chewing / quiet chewing (sound words) | 2026-11-26 |
+| 音を立てます / おとをたてます | oto o tatemasu | make noise | 2026-11-26 |
+| 箸を立てます / はしをたてます | hashi o tatemasu | stand chopsticks upright | 2026-11-26 |
+| 絶対に / ぜったいに | zettai ni | absolutely (never) | 2026-11-26 |
+| 葬式 / そうしき | sōshiki | funeral | 2026-11-26 |
+| 亡くなった人 / なくなったひと | nakunatta hito | a person who has died | 2026-11-26 |
+| 骨 / ほね | hone | bone | 2026-11-26 |
+| おしまい | oshimai | the end | 2026-11-26 |
+| ファミレス / ファミリーレストラン | famiresu | family restaurant (sign) | 2026-11-26 |
+| 辛さ / 甘口 / 中辛 / 辛口 | karasa / amakuchi / chūkara / karakuchi | spiciness / mild / medium / hot (menu) | 2026-11-26 |
+| 〜付き / つき | ~ tsuki | comes with ~ (menu) | 2026-11-26 |
+| 無料 / むりょう | muryō | free of charge (sign) | 2026-11-26 |
+| お子様ランチ / おこさまランチ | okosama ranchi | kids' lunch plate (menu) | 2026-11-26 |
+| ドリンクバー | dorinku bā | self-serve drink bar (menu) | 2026-11-26 |
+| 単品 / たんぴん | tanpin | à la carte (menu) | 2026-11-26 |
+| お冷 / おしぼり / おひや | ohiya / oshibori | cold water / wet hand towel | 2026-11-26 |
+| セルフサービス | serufu sābisu | self-service (sign) | 2026-11-26 |
+| ご注文 / ごちゅうもん | gochūmon | order (polite) | 2026-11-26 |
+| お会計 / レジ / おかいけい | okaikei / reji | the bill / register | 2026-11-26 |
 
 ## Grammar points
 
@@ -719,3 +768,18 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 今までずっと〜ています | have been ~ing all along until now | 2026-11-23 |
 | Nのうち | out of N (４７都道府県のうち４つ) | 2026-11-23 |
 | 住んでいます / 住んでいました / 住んだことがあります | live (now) / lived (then) / have lived (at some point) | 2026-11-23 |
+| 〜でしょう？ (何を食べたでしょう？) | quiz question: guess what ~? | 2026-11-26 |
+| 〜と思いますか？ | what do you think ~? | 2026-11-26 |
+| 〜てあります (書いてあります) | has been ~ed, state left by someone (書いてあります, 飾ってあります) | 2026-11-26 |
+| 飲めません / 食べられません | can't drink / can't eat (potential form, recognize; 辛いものが食べられません) | 2026-11-26 |
+| 〜かな？ | I wonder ~? (to yourself: 牛肉かな？) | 2026-11-26 |
+| 〜が一番好きでした | ~ was my favorite (past) | 2026-11-26 |
+| また行きたいと思いました | I thought I'd like to go again | 2026-11-26 |
+| 〜くて、〜 (おいしくて、また行きたい) | te-form of i-adjectives linking a reason/sequence (recycled) | 2026-11-26 |
+| 〜てはいけません | must not ~ (肘をついてはいけません); opposite of 〜なければいけません | 2026-11-26 |
+| 〜ましょう | let's ~ / you should ~ (持って食べましょう) | 2026-11-26 |
+| 〜たまま (置いたまま) | leaving it as is, while still ~ | 2026-11-26 |
+| 〜なくていいです (持たなくていいです) | don't have to ~ | 2026-11-26 |
+| 〜ずに (音を立てずに) | without ~ing (recognize) | 2026-11-26 |
+| [plain verb]+な (食べるな) | blunt "Don't ~!" (parent to child; recognize only) | 2026-11-26 |
+| AからBへ | from A to B (箸から箸へ) | 2026-11-26 |
