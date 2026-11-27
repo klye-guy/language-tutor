@@ -618,6 +618,49 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | セルフサービス | serufu sābisu | self-service (sign) | 2026-11-26 |
 | ご注文 / ごちゅうもん | gochūmon | order (polite) | 2026-11-26 |
 | お会計 / レジ / おかいけい | okaikei / reji | the bill / register | 2026-11-26 |
+| 泊まります / とまります | tomarimasu | stay overnight | 2026-11-27 |
+| 〜泊 (１泊/２泊/３泊) | ippaku / nihaku / sanpaku | ~ nights (hotel stay) | 2026-11-27 |
+| ルームツアー | rūmu tsuā | room tour | 2026-11-27 |
+| 〜着 / 〜ちゃく | ~ chaku | counter for clothes | 2026-11-27 |
+| シャワー室 / 浴槽 / バスタブ | shawā shitsu / yokusō / basutabu | shower room / bathtub | 2026-11-27 |
+| 洗面台 / 蛇口 / 鏡 | senmendai / jaguchi / kagami | sink / faucet / mirror | 2026-11-27 |
+| 床 / ゆか | yuka | floor | 2026-11-27 |
+| お湯を沸かす / 電気ケトル | oyu o wakasu / denki ketoru | boil water / electric kettle | 2026-11-27 |
+| 金庫 / 貴重品 | kinko / kichōhin | safe / valuables | 2026-11-27 |
+| 大事な / だいじな | daiji na | important, precious | 2026-11-27 |
+| 髪を乾かす / ドライヤー | kami o kawakasu / doraiyā | dry hair / hair dryer | 2026-11-27 |
+| 冷蔵庫 / れいぞうこ | reizōko | fridge | 2026-11-27 |
+| 空っぽ / からっぽ | karappo | empty | 2026-11-27 |
+| 両脇 / 一番奥 | ryōwaki / ichiban oku | both sides / all the way at the back | 2026-11-27 |
+| 窓 / まど | mado | window | 2026-11-27 |
+| 先週末 / せんしゅうまつ | senshūmatsu | last weekend | 2026-11-27 |
+| 温泉 / 温泉地 | onsen / onsenchi | hot spring / hot-spring resort | 2026-11-27 |
+| 〜で有名 | ~ de yūmei | famous for ~ | 2026-11-27 |
+| 義理の妹 / 義理の両親 | giri no imōto / giri no ryōshin | sister-in-law / parents-in-law | 2026-11-27 |
+| 結婚式 / けっこんしき | kekkonshiki | wedding ceremony | 2026-11-27 |
+| 実家 / じっか | jikka | family home | 2026-11-27 |
+| 親戚 / しんせき | shinseki | relatives | 2026-11-27 |
+| 着物 / 袴 | kimono / hakama | kimono / hakama | 2026-11-27 |
+| 屋内プール / 露天風呂 | okunai pūru / rotenburo | indoor pool / outdoor hot-spring bath | 2026-11-27 |
+| 眺め / 気持ちいい | nagame / kimochi ii | view / feels good | 2026-11-27 |
+| 裸 / 服を脱ぐ | hadaka / fuku o nugu | naked / take off clothes | 2026-11-27 |
+| 男女別 / 男湯 / 女湯 | danjo betsu / otokoyu / onnayu | gender-separated / men's bath / women's bath | 2026-11-27 |
+| 水着 / みずぎ | mizugi | swimsuit | 2026-11-27 |
+| 水族館 / すいぞくかん | suizokukan | aquarium | 2026-11-27 |
+| サメ / エイ / クラゲ / 亀 / ヒトデ | same / ei / kurage / kame / hitode | shark / ray / jellyfish / turtle / starfish | 2026-11-27 |
+| イルカ / ペンギン / アシカ / アザラシ / セイウチ | iruka / pengin / ashika / azarashi / seiuchi | dolphin / penguin / sea lion / seal / walrus | 2026-11-27 |
+| 触ります / さわります | sawarimasu | touch | 2026-11-27 |
+| 意外と / 柔らかい | igai to / yawarakai | surprisingly / soft | 2026-11-27 |
+| 猿 / 群れ | saru / mure | monkey / troop, group | 2026-11-27 |
+| 看板 / かんばん | kanban | sign, signboard | 2026-11-27 |
+| 持ち込み / もちこみ | mochikomi | bringing (something) in | 2026-11-27 |
+| ご案内 / ごあんない | goannai | information, guide (sign) | 2026-11-27 |
+| チェックイン / チェックアウト / フロント | chekku in / chekku auto / furonto | check-in / check-out / front desk | 2026-11-27 |
+| 内線 / ないせん | naisen | phone extension | 2026-11-27 |
+| 大浴場 / 入浴 | daiyokujō / nyūyoku | large communal bath / bathing (sign) | 2026-11-27 |
+| 朝食 / バイキング | chōshoku / baikingu | breakfast / buffet | 2026-11-27 |
+| 客室 / きゃくしつ | kyakushitsu | guest room | 2026-11-27 |
+| 館内 / 全面禁煙 | kannai / zenmen kin'en | inside the building / no smoking anywhere | 2026-11-27 |
 
 ## Grammar points
 
@@ -783,3 +826,14 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 〜ずに (音を立てずに) | without ~ing (recognize) | 2026-11-26 |
 | [plain verb]+な (食べるな) | blunt "Don't ~!" (parent to child; recognize only) | 2026-11-26 |
 | AからBへ | from A to B (箸から箸へ) | 2026-11-26 |
+| [n]泊します / 〜に泊まります | stay [n] nights / stay at ~ (１泊 ippaku, ２泊 nihaku, ３泊 sanpaku) | 2026-11-27 |
+| 〜が置いてあります | has been set out (〜てあります with 置く; recycled from Day 15) | 2026-11-27 |
+| 〜がかかっています | is hanging (state 〜ています) | 2026-11-27 |
+| [dictionary verb]+ことができます | can ~ (入ることができます, 触ることができました) | 2026-11-27 |
+| [noun]+できません (持ち込みできません) | ~ not possible / not allowed (signs) | 2026-11-27 |
+| 〜のまま (水着のまま) | still in ~, as is (recycled 〜たまま) | 2026-11-27 |
+| 〜に似ています | looks like ~ | 2026-11-27 |
+| Aもいれば、Bもいます | some are A, some are B (recognize) | 2026-11-27 |
+| 〜てみたら (触ってみたら) | when I tried ~ing | 2026-11-27 |
+| 〜に分かれています | is divided into ~ | 2026-11-27 |
+| 〜てしまいます → 〜ちゃいます (取られちゃいます) | casual "will end up ~" (recognize) | 2026-11-27 |
