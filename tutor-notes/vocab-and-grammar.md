@@ -661,6 +661,37 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 朝食 / バイキング | chōshoku / baikingu | breakfast / buffet | 2026-11-27 |
 | 客室 / きゃくしつ | kyakushitsu | guest room | 2026-11-27 |
 | 館内 / 全面禁煙 | kannai / zenmen kin'en | inside the building / no smoking anywhere | 2026-11-27 |
+| 寿司 / お寿司 | sushi | sushi | 2026-11-28 |
+| 酢 / 酢飯 / すめし | su / sumeshi | vinegar / vinegared sushi rice | 2026-11-28 |
+| 酸っぱい / すっぱい | suppai | sour | 2026-11-28 |
+| 生の魚 / 生もの | nama no sakana / namamono | raw fish / raw food | 2026-11-28 |
+| 焼いた / 煮た | yaita / nita | grilled / simmered | 2026-11-28 |
+| わさび / サビ抜き | wasabi / sabinuki | wasabi / without wasabi | 2026-11-28 |
+| 注文します / ちゅうもんします | chūmon shimasu | order | 2026-11-28 |
+| 種類 / しゅるい | shurui | type, kind | 2026-11-28 |
+| 握ります / にぎります | nigirimasu | form by hand, grip | 2026-11-28 |
+| 海苔 / のり | nori | seaweed sheet | 2026-11-28 |
+| 巻きます / 散らします / 押します | makimasu / chirashimasu / oshimasu | roll / scatter / press | 2026-11-28 |
+| 具 / ぐ | gu | topping, filling | 2026-11-28 |
+| 握り寿司 / 軍艦巻き / ちらし寿司 / 押し寿司 / 巻き寿司 / 手巻き寿司 | nigiri / gunkan-maki / chirashi / oshi / maki / temaki | types of sushi | 2026-11-28 |
+| 軍艦 / ぐんかん | gunkan | warship | 2026-11-28 |
+| 手前 / 奥 | temae / oku | front (near side) / back | 2026-11-28 |
+| 形 / かたち | katachi | shape | 2026-11-28 |
+| 丸 / 四角 / 三角 | maru / shikaku / sankaku | circle / square / triangle | 2026-11-28 |
+| 昆布 / 鮭（シャケ） / 明太子 / 梅 | konbu / sake (shake) / mentaiko / ume | kelp / salmon / pollock roe / pickled plum | 2026-11-28 |
+| シーチキン / ツナマヨ / マヨネーズ | shiichikin / tsuna mayo / mayonēzu | canned tuna / tuna mayo / mayonnaise | 2026-11-28 |
+| 開けます / 開いています | akemasu / aite imasu | open (something) / is open | 2026-11-28 |
+| 番号 / ばんごう | bangō | number | 2026-11-28 |
+| 指でつまみます / 引きます | yubi de tsumamimasu / hikimasu | pinch with fingers / pull | 2026-11-28 |
+| 激しく / ゆっくり / 優しく | hageshiku / yukkuri / yasashiku | roughly / slowly / gently | 2026-11-28 |
+| 破れます / やぶれます | yaburemasu | tear, rip | 2026-11-28 |
+| 半分に割ります | hanbun ni warimasu | split in half | 2026-11-28 |
+| 回転寿司 / かいてんずし | kaiten-zushi | conveyor-belt sushi | 2026-11-28 |
+| 皿 / 値段 | sara / nedan | plate / price | 2026-11-28 |
+| 巻物 / 汁物 | makimono / shirumono | rolls / soups (menu) | 2026-11-28 |
+| 炙り / あぶり | aburi | seared | 2026-11-28 |
+| ガリ / 醤油 | gari / shōyu | pickled ginger / soy sauce | 2026-11-28 |
+| 鉄火巻 / かっぱ巻 | tekka-maki / kappa-maki | tuna roll / cucumber roll | 2026-11-28 |
 
 ## Grammar points
 
@@ -837,3 +868,13 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 〜てみたら (触ってみたら) | when I tried ~ing | 2026-11-27 |
 | 〜に分かれています | is divided into ~ | 2026-11-27 |
 | 〜てしまいます → 〜ちゃいます (取られちゃいます) | casual "will end up ~" (recognize) | 2026-11-27 |
+| [verb]+[noun] describing food (魚を載せた食べ物, わさびが入っていないお寿司) | relative clause: food that ~ | 2026-11-28 |
+| 〜て作るので〜といいます / 〜と呼ばれています | it's made by ~ing, so it's called ~ / is called ~ | 2026-11-28 |
+| 〜とは〜のことです / 〜の略です | ~ means ~ / is short for ~ | 2026-11-28 |
+| 〜を抜いてもらいます / 〜抜き | have ~ left out / without ~ (サビ抜き) | 2026-11-28 |
+| [noun]でお願いします (サビ抜きでお願いします) | ~, please (ordering a variation; recycled from times) | 2026-11-28 |
+| どうやって〜か知っていますか？ | do you know how to ~? (embedded question) | 2026-11-28 |
+| まず(は)〜。次は〜。最後は〜。 | first / next / finally (instructions) | 2026-11-28 |
+| 〜ちゃダメです / 〜ちゃいけません | casual must not ~ (= 〜てはいけません) | 2026-11-28 |
+| 〜たら、〜ちゃいます (破れちゃいます) | if you ~, it'll end up ~ (casual 〜てしまいます) | 2026-11-28 |
+| AかBかCか、どれが〜ですか | A, B, or C: which ~? | 2026-11-28 |
