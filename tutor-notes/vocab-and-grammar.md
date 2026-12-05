@@ -692,6 +692,47 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 炙り / あぶり | aburi | seared | 2026-11-28 |
 | ガリ / 醤油 | gari / shōyu | pickled ginger / soy sauce | 2026-11-28 |
 | 鉄火巻 / かっぱ巻 | tekka-maki / kappa-maki | tuna roll / cucumber roll | 2026-11-28 |
+| たこ焼き | takoyaki | octopus balls (Osaka street food) | 2026-12-05 |
+| 大阪 / 名物 (大阪名物) | Ōsaka / meibutsu | Osaka / famous local specialty | 2026-12-05 |
+| 材料 | zairyō | ingredients | 2026-12-05 |
+| みじん切り | mijingiri | finely chopped | 2026-12-05 |
+| キャベツ / ネギ | kyabetsu / negi | cabbage / green onion | 2026-12-05 |
+| 天かす | tenkasu | crunchy tempura bits | 2026-12-05 |
+| 作り方 | tsukurikata | how to make it, recipe | 2026-12-05 |
+| 混ぜます / 混ざります | mazemasu / mazarimasu | mix (something) / get mixed | 2026-12-05 |
+| 泡立て器 / ボウル | awadateki / bōru | whisk / bowl | 2026-12-05 |
+| 生地 | kiji | batter, dough | 2026-12-05 |
+| サラサラ / ドロドロ | sarasara / dorodoro | thin and runny / thick and gloopy | 2026-12-05 |
+| 穴 | ana | hole | 2026-12-05 |
+| 火をつけます / 火を消します | hi o tsukemasu / kesumasu | turn the heat on / off | 2026-12-05 |
+| 温めます | atatamemasu | heat (something) up | 2026-12-05 |
+| 油を引きます | abura o hikimasu | oil the pan | 2026-12-05 |
+| 流し入れます | nagashiiremasu | pour in | 2026-12-05 |
+| 竹串 | takegushi | bamboo skewer | 2026-12-05 |
+| 回します | mawashimasu | turn, rotate (something) | 2026-12-05 |
+| 完成 / 完成しました | kansei | finished, complete | 2026-12-05 |
+| ソース / 鰹節 / 青のり | sōsu / katsuobushi / aonori | sauce / bonito flakes / green seaweed powder | 2026-12-05 |
+| たっぷり | tappuri | lots of, generous amount | 2026-12-05 |
+| 唐辛子 | tōgarashi | chili pepper | 2026-12-05 |
+| ニラ | nira | garlic chives | 2026-12-05 |
+| 大根 / 大根おろし | daikon / daikon oroshi | daikon radish / grated daikon | 2026-12-05 |
+| オープンサンド / 生ハム | ōpun sando / nama hamu | open-face sandwich / prosciutto | 2026-12-05 |
+| カリカリ / カリッと | karikari / karitto | crispy, crunchy | 2026-12-05 |
+| とろける (とろ〜り) | torokeru | melt, gooey | 2026-12-05 |
+| モチモチ | mochimochi | chewy, springy | 2026-12-05 |
+| 海老 / キノコ | ebi / kinoko | shrimp / mushroom | 2026-12-05 |
+| 和風 | wafū | Japanese-style | 2026-12-05 |
+| ブドウ / 紫 | budō / murasaki | grapes / purple | 2026-12-05 |
+| 炭酸 / シュワシュワ | tansan / shuwashuwa | carbonated / fizzy | 2026-12-05 |
+| ココア | kokoa | hot cocoa | 2026-12-05 |
+| 肌寒い | hadasamui | chilly | 2026-12-05 |
+| 特に | toku ni | especially | 2026-12-05 |
+| いつも | itsumo | always | 2026-12-05 |
+| ポン酢 | ponzu | citrus soy sauce (Read it) | 2026-12-05 |
+| 焼きたて | yakitate | freshly cooked (Read it) | 2026-12-05 |
+| ご注意ください | go-chūi kudasai | please be careful (Read it) | 2026-12-05 |
+| 店内 | tennai | inside the shop (Read it) | 2026-12-05 |
+| 現金 / 現金のみ | genkin / genkin nomi | cash / cash only (Read it) | 2026-12-05 |
 
 ## Grammar points
 
@@ -878,3 +919,14 @@ _Running list of words, phrases, and grammar points introduced in lessons, so la
 | 〜ちゃダメです / 〜ちゃいけません | casual must not ~ (= 〜てはいけません) | 2026-11-28 |
 | 〜たら、〜ちゃいます (破れちゃいます) | if you ~, it'll end up ~ (casual 〜てしまいます) | 2026-11-28 |
 | AかBかCか、どれが〜ですか | A, B, or C: which ~? | 2026-11-28 |
+| 〜そうです / 〜そうですね！ (辛そう, おいしそう) | looks ~ (i-adj stem + そう; reacting to food); recycled from 嬉しそう | 2026-12-05 |
+| [place]に行くと、いつも〜を頼みます | whenever I go to ~, I always order ~ (〜と = whenever) | 2026-12-05 |
+| 〜まで〜ます (粉がなくなるまで混ぜます) | do ~ until ~ | 2026-12-05 |
+| 〜たら (混ざったら粉を入れます) | once ~, (do next step); recycled in recipe instructions | 2026-12-05 |
+| 〜くします (丸くします) | make something ~ (i-adj → 〜く + します) | 2026-12-05 |
+| AじゃなくてB (ドロドロじゃなくてサラサラ) | not A but B (casual; recycled) | 2026-12-05 |
+| 〜みたいに (コーラみたいにシュワシュワ) | like ~, in the way ~ is | 2026-12-05 |
+| 全部好きだけど、一番は〜です | I like them all, but number one is ~ (〜けど = but) | 2026-12-05 |
+| 〜ので、〜たいと思いました。それで〜 | because ~, I thought I wanted ~. So (that's why) ~ | 2026-12-05 |
+| 何[noun]が一番好きですか？ (何パスタ) | what kind of ~ do you like best? | 2026-12-05 |
+| 〜ための / 〜専用 (たこ焼き専用のホットプレート) | for (the purpose of) ~ / dedicated to ~ (recognize) | 2026-12-05 |
